@@ -1,0 +1,29 @@
+{
+  "source_file": "data/raw/city_day.csv",
+  "raw_rows": 29531,
+  "cleaned_rows": 29531,
+  "columns": 16,
+  "cities": 26,
+  "date_min": "2015-01-01",
+  "date_max": "2020-07-01",
+  "duplicate_city_date_rows_removed": 0,
+  "invalid_dates": 0,
+  "aqi_missing": 4681,
+  "aqi_above_500_flagged_not_deleted": 543,
+  "negative_numeric_values_replaced_with_missing": {
+    "PM2.5": 0,
+    "PM10": 0,
+    "NO": 0,
+    "NO2": 0,
+    "NOx": 0,
+    "NH3": 0,
+    "CO": 0,
+    "SO2": 0,
+    "O3": 0,
+    "Benzene": 0,
+    "Toluene": 0,
+    "Xylene": 0,
+    "AQI": 0
+  },
+  "imputation_policy": "No pollutant or AQI numeric values imputed. Missing values are retained. Missing AQI_Bucket is derived only when AQI is within 0-500."
+}
